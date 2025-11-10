@@ -1,4 +1,5 @@
 build:
+	@mkdir -p bin
 	@go build -o bin/ecom cmd/main.go
 
 test:
@@ -6,3 +7,6 @@ test:
 
 run: build
 	@./bin/ecom
+
+clean:
+	@rm -rf bin
